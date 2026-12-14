@@ -28,7 +28,7 @@ on:
         description: 'Stop after the tree is prepared and verified (no build)'
         type: boolean
         required: false
-        default: false
+        default: true
 
 env:
   BASE_REPO: https://github.com/kuncy7/openwrt-nss-edma.git
