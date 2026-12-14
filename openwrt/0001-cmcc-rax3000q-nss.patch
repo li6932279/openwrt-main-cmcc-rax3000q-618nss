@@ -177,9 +177,9 @@ index 0861b42..57c65cc 100644
 +		# image extracts it as-is.
 +		caldata_extract "0:art" 0x1000 0x20000
 +		;;
- 	cudy,p5)
+ 	cudy,p5|\
+ 	cudy,p5-ubootmod)
  		caldata_extract "0:art" 0x1000 0x20000
- 		wlan_mac=$(get_mac_binary "$(find_mtd_chardev bdinfo)" 0xde00)
 @@ -166,6 +175,11 @@ case "$FIRMWARE" in
  		ath11k_remove_regdomain
  		ath11k_set_macflag
@@ -189,6 +189,6 @@ index 0861b42..57c65cc 100644
 +		# patching (see the comment in the IPQ5018 case above).
 +		caldata_extract "0:art" 0x26800 0x20000
 +		;;
- 	cudy,p5)
+ 	cudy,p5|\
+ 	cudy,p5-ubootmod)
  		caldata_extract "0:art" 0x26800 0x20000
- 		wlan_mac=$(get_mac_binary "$(find_mtd_chardev bdinfo)" 0xde00)
